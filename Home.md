@@ -28,7 +28,7 @@ Again thanks to programmers taking the time to think, it is much more of a rare 
 
 **More Productive:**
 For this part there is another that did a much better job at explaining this part than I can.  Please see:
-[Why I stay with RISC OS.  By Paul Vigay]: http://www.riscos.org/articles/pv_nov2006b.html
+[Why I stay with RISC OS.  By Paul Vigay](http://www.riscos.org/articles/pv_nov2006b.html)
 
 **Easier to use:**
 Many whom are familiar with other modern Operating Systems and Windowing Systems complain about it being difficult to learn RISC OS.  This is only because they are familiar with other Desktop OS's and Windowing Environments that are nearly identical to each other (Macintosh System Software, Amiga OS, Win32, most Linux/Unix desktop environments, BeOS, etc are near identical in use) and not how easy RISC OS is.  I can say this having taught people to use there first Desktop OS and Windowing Environment having to use a number of different options.
