@@ -18,7 +18,7 @@ Amiga OS is very much a decent OS that I do use, nearly as much as RISC OS.
 
 **Fewer Lockups:**
 
-Even though  RISC OS is a cooperative multitasking OS with limited memory protection, it is much likely that a program running on RISC OS will lock up on you than it is on most other systems.  This is likely largely do to the OS being cooperative multitasking, and thus giving programmers good incentive to do a good job at remaining responsive (and it is easy to do it correctly in RISC OS).
+Even though  RISC OS is a cooperative multitasking OS with limited memory protection, it is much less likely that a program running on RISC OS will lock up on you than it is on most other systems.  This is likely largely do to the OS being cooperative multitasking, and thus giving programmers good incentive to do a good job at remaining responsive (and it is easy to do it correctly in RISC OS).
 
 Think about how often you have a program lock up on your modern OS, regardless of what OS that may be.  On some OS's this is truly terrible, as the program will lock up becoming a zombie, and depending on the nature of the task you may not be able to kill it.
 
