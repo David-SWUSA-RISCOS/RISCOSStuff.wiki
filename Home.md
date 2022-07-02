@@ -22,13 +22,13 @@ Even though  RISC OS is a cooperative multitasking OS with limited memory protec
 
 Think about how often you have a program lock up on your modern OS, regardless of what OS that may be.  On some OS's this is truly terrible, as the program will lock up becoming a zombie, and depending on the nature of the task you may not be able to kill it.
 
-On RISC OS it is extremely rare for an application to lock up.  Applications that run in single tasking (thus stopping all others) are known to do so, so the user tends to know to quite other tasks, or expect them to freeze while single tasking though resume normal operation as soon as you return to the WIMP (single tasking applications are almost universally full screen).  Multitasking applications just work, being extremely rare to see a lock up or application crash.
+On RISC OS it is extremely rare for an application to lock up.  Applications that run in single tasking (thus stopping all others) are known to do so, so the user tends to know to quit other tasks, or expect them to freeze while single tasking though resume normal operation as soon as you return to the WIMP (single tasking applications are almost universally full screen).  Multitasking applications just work, being extremely rare to see a lock up or application crash.
 
 When using a modern Linux with the ROX Desktop Environment and equivalent applications to what I would use in RISC SO, the applications tend to go zombie multiple times per week, this does not happen with the RISC OS applications that do the same thing.  I have tried many different applications in each category to eliminate the possibility of just being one bad program. The same goes for Win32 programs (though much more often than on Linux), be it on an MS-Windows system, Wine, or ReactOS (though ReactOS is better than the other two).
 
 Even with Haiku OS or BeOS this is a notable issue, and more common than one would like.  When I attempt to be productive on BeOS or Haiku OS programs go zombie about once to twice per week.
 
-Though on RISC OS a zombie is nearly never seen.  And on the once every few months occasion that you do see one take over when it is not supposed to it is usually a UnixLib application ported from another OS.
+Though on RISC OS a zombie is nearly never seen.  And on the once every few months occasion that you do see one take over when it is not supposed to, it is usually a UnixLib application ported from another OS.
 
 **Fewer System Crashes:**
 
