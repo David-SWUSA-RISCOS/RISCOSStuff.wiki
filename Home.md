@@ -56,3 +56,15 @@ There is one other Operating System that is almost (though not quite) as easy to
 **The User Interface**
 
 This is a huge topic, so just a few brief comments here.
+
+## Why I am slow on GiHub:
+
+Unfortunately whoever designed the web interface for GitHub decided that they are going to use client side scripting.  This eliminates the ability to use real web browser, having to use bloat browsers instead.  Also many browsers today treat JS as a local application in many ways, including memory management, and many of the scripts used tend to be leaky.
+
+There is very rarely a good reason to use JavaScript (AKA ECMA Script), and in the cases where it does have a use there is always the ability to accomplish the same task without using JS.  This goes for all things, weather it being file upload/download/management on a remote system, Video Streaming, Audio Streaming, secure submission of data, file editing, etc, etc.   All these things can be done in HTML without any client side scripts, especially now that video formats are part of the standard for embedded objects.
+
+There is nothing wrong with using JavaScript in a site, though always provide a fallback for those of us that enjoy using the site and do not want to waste the memory, bandwidth, and CPU time that JS takes.  Requiring JS is just another way of locking out users that are perfectly able to handle the protocols and encryption needed for all things on the web.
+
+Then there is this new method of having to bend over backwards and not use your password to use a command line Git client on github.  This is wrong, it does not add any value, it does not add any security to the system, and it is another attempt to lock out users.
+
+As such GitHub is becoming more of a tertiary for my usage, more likely I am to put files on a normal web site first.  Though some stuff will make it here eventually.
