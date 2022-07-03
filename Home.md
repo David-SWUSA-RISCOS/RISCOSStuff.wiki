@@ -57,6 +57,22 @@ There is one other Operating System that is almost (though not quite) as easy to
 
 This is a huge topic, so just a few brief comments here.
 
+
+
+##. When to Use Other Systems:
+
+There are times that I use other Operating Systems.  Generally this comes in two parts, one being that I enjoy Amiga (been using it longer than RISC OS), the other is when I do not have the needed software available for RISC OS.
+
+For the case of software needed that I do not have on RISC OS; I will instead use another OS until I am able to get the appropriate software for RISC OS, or until I can write the needed software (if said software is simple enough to so do).  Once I am able to do the same thing on RISC OS I use RISC OS for the given task.
+
+Traditionally I have used Macintosh System Software for things that I can not do on RISC OS or Amiga OS.  This being because the 680x0 CPU is a good CISC design, and Macintosh System Software is not too bad to work with.
+
+It has reaches a point where needing another OS is very rare, as more of the software from the European and British side of the Atlantic Creek is available to us now.  There are still some types of applications that only seem to exist in the USA, and unfortunately do not have a clear license of distribution (as we passed stuff around on disks at meets until about 10 years ago for RISC OS in the United States of America).
+
+In the case of using Amiga: I use Amiga computers because I like Amiga OS and the computers it runs on.  I also like doing things in Amiga OS.  It is also the case that I will go to Amiga OS as the workspace for tings that I do not have the RISC OS software though do have the Amiga OS equivalent.
+
+
+
 ## Why I am slow on GiHub:
 
 **Scripting:**
