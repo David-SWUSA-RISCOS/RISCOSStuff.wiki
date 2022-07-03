@@ -63,6 +63,8 @@ Unfortunately whoever designed the web interface for GitHub decided that they ar
 
 There is very rarely a good reason to use JavaScript (AKA ECMA Script), and in the cases where it does have a use there is always the ability to accomplish the same task without using JS.  This goes for all things, weather it being file upload/download/management on a remote system, Video Streaming, Audio Streaming, secure submission of data, file editing, etc, etc.   All these things can be done in HTML without any client side scripts, especially now that video formats are part of the standard for embedded objects.
 
+If a web page is enough of an application to need to be an application (and github is not such) running in a browse, it should **not** be a web page, it should be an application that can be run stand alone on the local computer.  Be it a game, graphics program, conversion utility, whatever any full program does not belong in a web page (more on this somewhere else, this is a big issue today).
+
 There is nothing wrong with using JavaScript in a site, though always provide a fallback for those of us that enjoy using the site and do not want to waste the memory, bandwidth, and CPU time that JS takes.  Requiring JS is just another way of locking out users that are perfectly able to handle the protocols and encryption needed for all things on the web.
 
 Then there is this new method of having to bend over backwards and not use your password to use a command line Git client on github.  This is wrong, it does not add any value, it does not add any security to the system, and it is another attempt to lock out users.
