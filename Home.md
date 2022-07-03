@@ -24,7 +24,7 @@ Think about how often you have a program lock up on your modern OS, regardless o
 
 On RISC OS it is extremely rare for an application to lock up.  Applications that run in single tasking (thus stopping all others) are known to do so, so the user tends to know to quit other tasks, or expect them to freeze while single tasking though resume normal operation as soon as you return to the WIMP (single tasking applications are almost universally full screen).  Multitasking applications just work, being extremely rare to see a lock up or application crash.
 
-When using a modern Linux with the ROX Desktop Environment and equivalent applications to what I would use in RISC SO, the applications tend to go zombie multiple times per week, this does not happen with the RISC OS applications that do the same thing.  I have tried many different applications in each category to eliminate the possibility of just being one bad program. The same goes for Win32 programs (though much more often than on Linux), be it on an MS-Windows system, Wine, or ReactOS (though ReactOS is better than the other two).
+When using a modern Linux with the ROX Desktop Environment and equivalent applications to what I would use in RISC OS, the applications tend to go zombie multiple times per week, this does not happen with the RISC OS applications that do the same thing.  I have tried many different applications in each category to eliminate the possibility of just being one bad program. The same goes for Win32 programs (though much more often than on Linux), be it on an MS-Windows system, Wine, or ReactOS (though ReactOS is better than the other two).
 
 Even with Haiku OS or BeOS this is a notable issue, and more common than one would like.  When I attempt to be productive on BeOS or Haiku OS programs go zombie about once to twice per week.
 
@@ -57,6 +57,9 @@ There is one other Operating System that is almost (though not quite) as easy to
 
 This is a huge topic, so just a few brief comments here.
 
+**Less Bloatware**
+
+Generally speaking RISC OS programs are many times less memory hungry, many times less CPU hungry, and take much less disk space to do the same thing as giant programs on other systems.  This is with the RISC OS version being better at doing the task at hand.
 
 
 ##. When to Use Other Systems:
