@@ -24,7 +24,22 @@ GS/OS is well maintained to this day, and has all of the advantages of the Macin
 
 ProDOS is likely one of the best early generation command line single tasking Operating Systems around.  ProDOS is much more than just a Disk and File OS, it also provides good support for many device types, and reasonable extras.
 
-S
+SOS is a very well thought out OS and the original implementation of what we know as the ProDOS File System.
+
+GEOS shows how little space and memory is needed to implement a full Operating System including a Windowing System.  GEOS has some limits, though for an Operating System that runs well in 64KB of RAM and extremely good with 128KB of RAM it is quite an accomplishment.  Some of the modern clones and extensions bring GEOS to a level that is extraordinary.
+
+CBMDOS+KERNAL+MS-BASIC (CBM internal OS is spelled KERNAL with the A) is a very simple though effective combination of operating systems working together.  KERNAL is a full HW abstraction OS that is running on the main computer (Commodore 8-bit).  MS-BASIC provides the user interface, along with some OS functionality (more with later versions).  CBMDOS is the Operating System that runs on the disk drives, and understands the Disk and Files.  You use KERNAL to send commands to CBMDOS and the two communicate over a serial bus (parallel in the PET), thus eliminating the need for the computers OS to know details about disks and files.
+
+LUnix (Little Unix) and LNG (LUnix the Next Generation) is a good small Unix like OS that provides all the features of a real Unix (not this POSIX bloat, we are talking Unix as it was in the early through mid 1970s (when it ran on PDP-7 and PDP-11 computers with less than 30K Words of RAM).  These are great little Operating Systems' that embody the Unix philosophy in the positive direction very well (unlike most modern POSIX like and Unix like Operating Systems').
+
+QDOS was a very good set of core concepts, as far as the low level Operating System.  Things like how it handled a lot of I/O tasks as separate tasks in its Preemptive Multitasking environment.  Unfortunately there were issues with the builtin UI, as well as the original computers being very slow do to using an 8-bit bus version of the 68000 known as the 68008.
+
+SMSQ/E is a QDOS clone, and the one I am most familiar with.  This is mostly compatible with QDOS, though much improved in many ways.  It also was ported to faster 680x0 computers, including the Atari STE (where I first used it).  From this (and by way of this from QDOS) come many of the concept I put into task management on YASDOE (though not all).  The SuperBASIC implementation is a good language, if lacking when comapared to BBC-BASIC V (though almost all BASIC's are lacking when compared to BBC-BASIC v).
+
+MacMINT gives a crude bit of TOS and Unix on Macintosh computers.
+
+MINIX 1.5 is one of the best Unix like Operating Systems for personal computers that use 16 or 32-bit CPU's.  It is unfortunate that this branch of MINIX is no longer updated.
+
 
 ## Some good parts of RISC OS:
 
