@@ -14,6 +14,18 @@ Do not get me wrong there are other OS's I use from time to time, and one that I
 
 Amiga OS is very much a decent OS that I do use, nearly as much as RISC OS.
 
+I also enjoy using the Classic Macintosh Operating System.  This is one of the great systems for what it contributed to the world of computing from the point of view of resource management and clipping algorithm improvements for fast graphics.
+
+Then there are other great OS's that did not get updated to handle more RAM, or the CPU's on which they run are not updated anymore.  Many of these I still use (often in emulation).  These include GEOS (8-bit for the 6502), GS/OS, SOS, ProDOS, CBM-DOS+KERNAL+MS-BASIC, Lunix, QDOS (680x0 OS) and clones, MacMINT, and MINIX 1.5 (68K).
+
+Some of these are no longer maintained, though some are updated.
+
+GS/OS is well maintained to this day, and has all of the advantages of the Macintosh Operating System plus some that are unique to GS/OS.
+
+ProDOS is likely one of the best early generation command line single tasking Operating Systems around.  ProDOS is much more than just a Disk and File OS, it also provides good support for many device types, and reasonable extras.
+
+S
+
 ## Some good parts of RISC OS:
 
 **Fewer Lockups:**
